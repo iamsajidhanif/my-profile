@@ -1,0 +1,915 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sajid Hanif — Full Stack Engineer &amp; Cloud Native Developer</title>
+  <meta
+    name="description"
+    content="Portfolio of Muhammad Sajid — Certified Cloud Native Developer, Full Stack Engineer (MERN Stack), Assistant Tech Officer (IT) at SUPARCO, and Agentic & Robotic AI Engineer in training."
+  />
+  <meta name="author" content="Muhammad Sajid" />
+  <meta property="og:title" content="Muhammad Sajid — Full Stack Engineer & Cloud Native Developer" />
+  <meta
+    property="og:description"
+    content="Building scalable MERN applications, cloud-native systems, and exploring autonomous Agentic AI workflows."
+  />
+  <meta property="og:type" content="website" />
+
+  <!-- Preconnect & Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Apply saved theme before paint to prevent flash -->
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("ms-portfolio-theme");
+        if (saved === "dark" || saved === "light") {
+          document.documentElement.setAttribute("data-theme", saved);
+        }
+      } catch (e) {}
+    })();
+  </script>
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Scroll Progress Bar -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Skip to content -->
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- Header / Navigation -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#hero" class="brand" aria-label="Muhammad Sajid home">
+        <span class="brand-mark" aria-hidden="true">SH</span>
+        <span class="brand-text">Sajid Hanif</span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#experience" class="nav-link">Experience</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#education" class="nav-link">Education</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          class="icon-btn"
+          id="themeToggle"
+          aria-label="Toggle dark mode"
+          title="Toggle theme"
+        >
+          <svg class="icon icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+          </svg>
+          <svg class="icon icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="5" />
+            <line x1="12" y1="1" x2="12" y2="3" />
+            <line x1="12" y1="21" x2="12" y2="23" />
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64" />
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78" />
+            <line x1="1" y1="12" x2="3" y2="12" />
+            <line x1="21" y1="12" x2="23" y2="12" />
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36" />
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22" />
+          </svg>
+        </button>
+
+        <a href="#contact" class="btn btn-primary btn-sm nav-cta">Let&rsquo;s Talk</a>
+
+        <button
+          type="button"
+          class="icon-btn mobile-menu-btn"
+          id="menuToggle"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="mobileNav"
+        >
+          <svg class="icon icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6" />
+            <line x1="3" y1="12" x2="21" y2="12" />
+            <line x1="3" y1="18" x2="21" y2="18" />
+          </svg>
+          <svg class="icon icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18" />
+            <line x1="6" y1="6" x2="18" y2="18" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <nav class="mobile-nav" id="mobileNav" aria-label="Mobile navigation" hidden>
+      <a href="#about" class="mobile-nav-link">About</a>
+      <a href="#skills" class="mobile-nav-link">Skills</a>
+      <a href="#experience" class="mobile-nav-link">Experience</a>
+      <a href="#projects" class="mobile-nav-link">Projects</a>
+      <a href="#education" class="mobile-nav-link">Education</a>
+      <a href="#contact" class="mobile-nav-link">Contact</a>
+      <a href="#contact" class="btn btn-primary mobile-nav-cta">Let&rsquo;s Talk</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+      <div class="hero-bg-grid" aria-hidden="true"></div>
+      <div class="hero-glow hero-glow-1" aria-hidden="true"></div>
+      <div class="hero-glow hero-glow-2" aria-hidden="true"></div>
+
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Open to Full-Time Opportunities &middot; Karachi, Pakistan</span>
+          </div>
+
+          <h1 class="hero-title">
+            Hi, I&rsquo;m <span class="text-gradient">Sajid Hanif</span>
+          </h1>
+
+          <p class="hero-role" aria-live="polite">
+            <span class="role-prefix">&gt;_</span>
+            <span id="roleRotator">Full Stack Engineer (MERN Stack)</span>
+            <span class="role-cursor" aria-hidden="true">|</span>
+          </p>
+
+          <p class="hero-lead">
+            Certified Cloud Native Developer and Full Stack MERN Engineer with a
+            comprehensive approach spanning frontend interfaces, backend architecture,
+            and cloud-native deployment. Backing modern software engineering with
+            24+ years of mission-critical ERP &amp; IT operations at
+            <strong>SUPARCO</strong>, Pakistan&rsquo;s National Space Agency &mdash; and
+            now advancing into autonomous Agentic &amp; Robotic AI systems.
+          </p>
+
+          <div class="hero-cta-row">
+            <a href="#projects" class="btn btn-primary">
+              <span>View Projects</span>
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12" />
+                <polyline points="12 5 19 12 12 19" />
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn-secondary">Get in Touch</a>
+            <button type="button" class="btn btn-ghost" id="printResumeBtn">
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="6 9 6 2 18 2 18 9" />
+                <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2" />
+                <rect x="6" y="14" width="12" height="8" />
+              </svg>
+              <span>Print CV</span>
+            </button>
+          </div>
+
+          <div class="hero-socials">
+            <a
+              href="https://github.com/iamsajidhanif"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-link"
+              aria-label="GitHub profile"
+            >
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.02 1.75 2.68 1.25 3.33.95.1-.74.4-1.25.73-1.54-2.56-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.17 1.18a11.02 11.02 0 0 1 5.77 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.58.23 2.75.11 3.04.74.81 1.18 1.83 1.18 3.09 0 4.42-2.69 5.39-5.26 5.68.41.36.78 1.06.78 2.13 0 1.54-.01 2.78-.01 3.16 0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z" />
+              </svg>
+              <span>GitHub</span>
+            </a>
+
+            <a
+              href="https://www.linkedin.com/in/iamsajidhanif"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-link"
+              aria-label="LinkedIn profile"
+            >
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M19 3A2 2 0 0 1 21 5v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z" />
+              </svg>
+              <span>LinkedIn</span>
+            </a>
+
+            <a
+              href="mailto:iamsajidhanif@gmail.com"
+              class="social-link"
+              aria-label="Send email to Muhammad Sajid"
+            >
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                <polyline points="22,6 12,13 2,6" />
+              </svg>
+              <span>iamsajidhanif@gmail.com</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="portrait-stage">
+            <div class="portrait-ring" aria-hidden="true"></div>
+            <div class="portrait-frame">
+              <img
+                src="assets/profile.jpg"
+                alt="Portrait of Muhammad Sajid"
+                class="portrait-img"
+                width="450"
+                height="600"
+              />
+            </div>
+
+            <div class="float-badge float-badge-top">
+              <span class="badge-icon badge-indigo" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z" />
+                </svg>
+              </span>
+              <div>
+                <strong>Cloud Native</strong>
+                <span>PIAIC Certified</span>
+              </div>
+            </div>
+
+            <div class="float-badge float-badge-bottom">
+              <span class="badge-icon badge-teal" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="3" />
+                  <path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83" />
+                </svg>
+              </span>
+              <div>
+                <strong>Agentic AI Track</strong>
+                <span>In Progress &middot; PIAIC</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Key Stats Strip -->
+      <div class="container">
+        <div class="stats-bar reveal">
+          <div class="stat-item">
+            <span class="stat-value">24+ yrs</span>
+            <span class="stat-label">IT &amp; ERP Experience at SUPARCO</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-value">2,000+</span>
+            <span class="stat-label">Employees Supported on Internal Systems</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-value">8</span>
+            <span class="stat-label">Certifications Across AI, Cloud &amp; Digital</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-value">3.5 / 4.0</span>
+            <span class="stat-label">Master of Computer Science (MCS) CGPA</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">About Me</span>
+          <h2 class="section-title">Bridging enterprise reliability with modern full-stack &amp; AI engineering</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-story reveal">
+            <p>
+              I am a <strong>Certified Cloud Native Developer</strong> and
+              <strong>Full Stack Engineer (MERN Stack)</strong> with a comprehensive
+              approach to software development &mdash; from responsive frontend interfaces
+              to resilient backend architecture and cloud-native deployment. With hands-on
+              expertise in <strong>MongoDB, Express.js, React.js, and Node.js</strong>, I
+              bridge the gap between clean user experiences and reliable backend performance,
+              guiding projects from concept to completion in alignment with business goals.
+            </p>
+            <p>
+              Committed to lifelong learning, I am currently enrolled in the
+              <strong>Certified Agentic and Robotic AI Engineer</strong> program
+              (1.5 years) at PIAIC. This advanced track focuses on building autonomous,
+              human-like AI agents and robotic systems using cloud-native technologies and
+              <strong>AgentOps</strong> practices &mdash; including <strong>Python</strong>,
+              <strong>OpenAI Agents SDK</strong>, <strong>Microsoft AutoGen</strong>,
+              <strong>LangGraph Cloud</strong>, and knowledge graphs for dynamic,
+              context-aware decision-making aligned with the future vision of <em>Agentia</em>.
+            </p>
+            <p>
+              I am a proactive problem-solver who thrives in fast-paced, high-pressure
+              environments. Whether working independently or collaborating across teams, I
+              bring strong leadership, logical thinking, and a strategic mindset to solve
+              complex challenges. I am currently seeking a <strong>full-time role</strong>
+              where I can contribute my technical depth and operational experience while
+              continuing to grow professionally.
+            </p>
+
+            <div class="interests-block">
+              <h3 class="mini-heading">Activities &amp; Interests</h3>
+              <div class="interest-pills">
+                <span class="pill">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z" />
+                    <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z" />
+                  </svg>
+                  Reading books
+                </span>
+                <span class="pill">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <polyline points="16 18 22 12 16 6" />
+                    <polyline points="8 6 2 12 8 18" />
+                  </svg>
+                  Learning new IT skills
+                </span>
+                <span class="pill">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <circle cx="11" cy="11" r="8" />
+                    <line x1="21" y1="21" x2="16.65" y2="16.65" />
+                  </svg>
+                  Continuous online research
+                </span>
+              </div>
+            </div>
+          </div>
+
+          <aside class="about-cards reveal">
+            <div class="pillar-card">
+              <div class="pillar-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="3" width="20" height="14" rx="2" />
+                  <line x1="8" y1="21" x2="16" y2="21" />
+                  <line x1="12" y1="17" x2="12" y2="21" />
+                </svg>
+              </div>
+              <div>
+                <h3>Full Stack MERN Engineering</h3>
+                <p>Scalable web applications with React.js, Next.js, TypeScript, Node.js, Express.js, and MongoDB.</p>
+              </div>
+            </div>
+
+            <div class="pillar-card">
+              <div class="pillar-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z" />
+                </svg>
+              </div>
+              <div>
+                <h3>Cloud-Native &amp; Containers</h3>
+                <p>Hands-on certification training with Linux, Docker, Kubernetes, AWS, and reproducible workflows.</p>
+              </div>
+            </div>
+
+            <div class="pillar-card">
+              <div class="pillar-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 2L2 7l10 5 10-5-10-5z" />
+                  <path d="M2 17l10 5 10-5" />
+                  <path d="M2 12l10 5 10-5" />
+                </svg>
+              </div>
+              <div>
+                <h3>Enterprise ERP Operations</h3>
+                <p>Long-term ownership of SUPARCO&rsquo;s SEAS suite across HRM, Supply Chain, and Admin services.</p>
+              </div>
+            </div>
+
+            <div class="pillar-card">
+              <div class="pillar-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="3" />
+                  <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9c.26.604.852.997 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z" />
+                </svg>
+              </div>
+              <div>
+                <h3>Agentic &amp; Robotic AI</h3>
+                <p>Currently advancing in autonomous agents, LangGraph Cloud, AutoGen, OpenAI Agents SDK &amp; AgentOps.</p>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section section-alt" id="skills">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Capabilities</span>
+          <h2 class="section-title">Skills &amp; Technical Stack</h2>
+          <p class="section-subtitle">
+            Core full-stack &amp; cloud-native tools from production practice, alongside
+            Agentic AI technologies currently in active study, additional digital skills,
+            and interpersonal strengths.
+          </p>
+        </div>
+
+        <div class="filter-bar reveal" role="tablist" aria-label="Filter skills by category" id="skillFilters">
+          <button type="button" class="filter-chip active" data-filter="all" role="tab" aria-selected="true">All</button>
+          <button type="button" class="filter-chip" data-filter="frontend" role="tab" aria-selected="false">Frontend</button>
+          <button type="button" class="filter-chip" data-filter="backend" role="tab" aria-selected="false">Backend &amp; Tooling</button>
+          <button type="button" class="filter-chip" data-filter="cloud" role="tab" aria-selected="false">Cloud &amp; DevOps</button>
+          <button type="button" class="filter-chip" data-filter="ai" role="tab" aria-selected="false">AI Track (Learning)</button>
+          <button type="button" class="filter-chip" data-filter="additional" role="tab" aria-selected="false">Additional</button>
+          <button type="button" class="filter-chip" data-filter="interpersonal" role="tab" aria-selected="false">Interpersonal</button>
+        </div>
+
+        <div class="skills-grid reveal" id="skillsGrid" aria-live="polite">
+          <!-- Populated by js/script.js from js/data.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Career Journey</span>
+          <h2 class="section-title">Professional Experience</h2>
+          <p class="section-subtitle">
+            Two decades of steady progression at
+            <strong>SUPARCO (Pakistan Space &amp; Upper Atmosphere Research Commission)</strong>
+            &mdash; Pakistan&rsquo;s National Space Agency.
+          </p>
+        </div>
+
+        <div class="timeline" id="experienceTimeline">
+          <!-- Role 1 -->
+          <article class="timeline-item is-open reveal">
+            <div class="timeline-marker" aria-hidden="true">
+              <span class="marker-dot marker-current"></span>
+            </div>
+            <div class="timeline-card">
+              <button type="button" class="timeline-toggle" aria-expanded="true">
+                <div class="timeline-head">
+                  <div class="timeline-meta">
+                    <span class="date-badge date-badge-active">MAY 2020 &ndash; PRESENT</span>
+                    <span class="org-tag">SUPARCO &middot; Karachi</span>
+                  </div>
+                  <h3 class="timeline-role">Assistant Tech Officer (IT)</h3>
+                  <p class="timeline-org">Pakistan Space &amp; Upper Atmosphere Research Commission</p>
+                </div>
+                <span class="chevron" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="6 9 12 15 18 9" />
+                  </svg>
+                </span>
+              </button>
+              <div class="timeline-body">
+                <p>
+                  Serving as Assistant Tech Officer (IT) at a prestigious R&amp;D
+                  organization &mdash; the National Space Agency of Pakistan. Core
+                  responsibilities include ensuring the smooth and uninterrupted operation
+                  of the <strong>SUPARCO Enterprise Application Suite (SEAS)</strong>, an
+                  integrated ERP system supporting key organizational functions across
+                  multiple departments, for acquiring and managing data from various
+                  Stocking Authorities within the <strong>Space Technology Wing</strong>.
+                </p>
+                <div class="module-groups">
+                  <div class="module-group">
+                    <h4>HRM Application</h4>
+                    <div class="module-chips">
+                      <span>Performance Management System</span>
+                    </div>
+                  </div>
+                  <div class="module-group">
+                    <h4>Admin &amp; Support Services</h4>
+                    <div class="module-chips">
+                      <span>Complaint Monitoring System</span>
+                    </div>
+                  </div>
+                  <div class="module-group">
+                    <h4>Supply Chain Management</h4>
+                    <div class="module-chips">
+                      <span>Inventory Management System</span>
+                      <span>Manufacturing Activity Control System (MACS)</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Role 2 -->
+          <article class="timeline-item is-open reveal">
+            <div class="timeline-marker" aria-hidden="true">
+              <span class="marker-dot"></span>
+            </div>
+            <div class="timeline-card">
+              <button type="button" class="timeline-toggle" aria-expanded="true">
+                <div class="timeline-head">
+                  <div class="timeline-meta">
+                    <span class="date-badge">MAY 2014 &ndash; APRIL 2020</span>
+                    <span class="org-tag">SUPARCO &middot; 6 Years</span>
+                  </div>
+                  <h3 class="timeline-role">Jr. Tech Officer (IT)</h3>
+                  <p class="timeline-org">Pakistan Space &amp; Upper Atmosphere Research Commission</p>
+                </div>
+                <span class="chevron" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="6 9 12 15 18 9" />
+                  </svg>
+                </span>
+              </button>
+              <div class="timeline-body">
+                <p>
+                  Provided support for customized ERP solutions across the organization.
+                  Responsibilities included assisting in system configuration, user support,
+                  troubleshooting technical issues, data management, and collaborating with
+                  different departments to streamline workflows and improve system usability.
+                </p>
+                <div class="module-chips standalone-chips">
+                  <span>Induction Proforma System</span>
+                  <span>Local Training System</span>
+                  <span>Foreign Training System</span>
+                  <span>Overtime System</span>
+                  <span>Vehicle Movement Control System</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Role 3 -->
+          <article class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true">
+              <span class="marker-dot"></span>
+            </div>
+            <div class="timeline-card">
+              <button type="button" class="timeline-toggle" aria-expanded="false">
+                <div class="timeline-head">
+                  <div class="timeline-meta">
+                    <span class="date-badge">MAY 2008 &ndash; APRIL 2014</span>
+                    <span class="org-tag">SUPARCO &middot; 6 Years</span>
+                  </div>
+                  <h3 class="timeline-role">Sr. IT Professional</h3>
+                  <p class="timeline-org">Pakistan Space &amp; Upper Atmosphere Research Commission</p>
+                </div>
+                <span class="chevron" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="6 9 12 15 18 9" />
+                  </svg>
+                </span>
+              </button>
+              <div class="timeline-body">
+                <p>
+                  Assisted in the management and maintenance of key internal systems
+                  supporting the administrative and operational needs of
+                  <strong>over 2,000 employees</strong>. Involved initiating and tracking
+                  requests, resolving system issues, coordinating across departments,
+                  ensuring accurate and timely updates, identifying bottlenecks, and
+                  proposing process enhancements.
+                </p>
+                <div class="module-chips standalone-chips">
+                  <span>Commitment System</span>
+                  <span>Move Sanction System</span>
+                  <span>PROMS (Project Monitoring System)</span>
+                  <span>Leave Management System</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Role 4 -->
+          <article class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true">
+              <span class="marker-dot"></span>
+            </div>
+            <div class="timeline-card">
+              <button type="button" class="timeline-toggle" aria-expanded="false">
+                <div class="timeline-head">
+                  <div class="timeline-meta">
+                    <span class="date-badge">APRIL 2002 &ndash; APRIL 2008</span>
+                    <span class="org-tag">SUPARCO &middot; 6 Years</span>
+                  </div>
+                  <h3 class="timeline-role">IT Professional</h3>
+                  <p class="timeline-org">Pakistan Space &amp; Upper Atmosphere Research Commission</p>
+                </div>
+                <span class="chevron" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="6 9 12 15 18 9" />
+                  </svg>
+                </span>
+              </button>
+              <div class="timeline-body">
+                <p>
+                  Assisted in managing internal administrative systems while handling office
+                  correspondence using Microsoft Office. Prepared reports and presentations
+                  to support internal communications and workflow efficiency.
+                </p>
+                <div class="module-chips standalone-chips">
+                  <span>Demand System</span>
+                  <span>Service Proforma System</span>
+                  <span>Microsoft Office Reporting</span>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section (Placeholder / Editable) -->
+    <section class="section section-alt" id="projects">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Selected Work</span>
+          <h2 class="section-title">Featured Projects</h2>
+          <p class="section-subtitle">
+            Clean showcase layouts ready to swap with your real repositories and live demos.
+          </p>
+          <div class="placeholder-notice">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="10" />
+              <line x1="12" y1="16" x2="12" y2="12" />
+              <line x1="12" y1="8" x2="12.01" y2="8" />
+            </svg>
+            <span>
+              <strong>Placeholder Content:</strong> Sample project cards are shown below.
+              Edit the <code>projects</code> array in <code>js/data.js</code> to replace them with your own work.
+            </span>
+          </div>
+        </div>
+
+        <div class="filter-bar reveal" role="tablist" aria-label="Filter projects by category" id="projectFilters">
+          <button type="button" class="filter-chip active" data-filter="all" role="tab" aria-selected="true">All Projects</button>
+          <button type="button" class="filter-chip" data-filter="fullstack" role="tab" aria-selected="false">Full Stack (MERN)</button>
+          <button type="button" class="filter-chip" data-filter="cloud" role="tab" aria-selected="false">Cloud Native</button>
+          <button type="button" class="filter-chip" data-filter="ai" role="tab" aria-selected="false">Agentic AI</button>
+          <button type="button" class="filter-chip" data-filter="enterprise" role="tab" aria-selected="false">Enterprise / ERP</button>
+        </div>
+
+        <div class="projects-grid reveal" id="projectsGrid" aria-live="polite">
+          <!-- Populated by js/script.js from js/data.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Education & Certifications Section -->
+    <section class="section" id="education">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Credentials</span>
+          <h2 class="section-title">Education &amp; Certifications</h2>
+          <p class="section-subtitle">
+            Academic foundation in computer science complemented by continuous
+            training in cloud-native engineering, agentic AI, and digital skills.
+          </p>
+        </div>
+
+        <!-- Featured Degree -->
+        <article class="degree-card reveal">
+          <div class="degree-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M22 10L12 5 2 10l10 5 10-5z" />
+              <path d="M6 12v5c0 1.66 2.69 3 6 3s6-1.34 6-3v-5" />
+            </svg>
+          </div>
+          <div class="degree-body">
+            <div class="degree-meta">
+              <span class="date-badge">2008 &ndash; 2010</span>
+              <span class="cgpa-badge">CGPA: 3.5 / 4.0</span>
+            </div>
+            <h3>Master of Computer Science (MCS)</h3>
+            <p>DIHE (Dadabhoy Institute of Higher Education) &ndash; Main Campus Karachi</p>
+          </div>
+        </article>
+
+        <!-- Certifications Header + Filter -->
+        <div class="cert-header-row reveal">
+          <h3 class="sub-section-title">Professional Certifications <span class="count-pill">8</span></h3>
+          <div class="filter-bar compact" role="tablist" aria-label="Filter certifications" id="certFilters">
+            <button type="button" class="filter-chip active" data-filter="all" role="tab" aria-selected="true">All</button>
+            <button type="button" class="filter-chip" data-filter="tech" role="tab" aria-selected="false">AI &amp; Cloud</button>
+            <button type="button" class="filter-chip" data-filter="digital" role="tab" aria-selected="false">Digital &amp; Design</button>
+          </div>
+        </div>
+
+        <div class="certs-grid reveal" id="certsGrid" aria-live="polite">
+          <!-- Populated by js/script.js from js/data.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section section-alt" id="contact">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Get in Touch</span>
+          <h2 class="section-title">Let&rsquo;s Build Something Reliable Together</h2>
+          <p class="section-subtitle">
+            I&rsquo;m open to full-time software engineering roles, cloud-native projects,
+            and technical collaborations. Feel free to reach out directly.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info reveal">
+            <div class="contact-card">
+              <div class="contact-card-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                  <polyline points="22,6 12,13 2,6" />
+                </svg>
+              </div>
+              <div class="contact-card-body">
+                <span class="contact-label">Email</span>
+                <a href="mailto:iamsajidhanif@gmail.com" class="contact-value">iamsajidhanif@gmail.com</a>
+              </div>
+              <button
+                type="button"
+                class="copy-btn"
+                data-copy="iamsajidhanif@gmail.com"
+                data-copy-label="Email"
+                aria-label="Copy email address"
+                title="Copy email"
+              >
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="9" y="9" width="13" height="13" rx="2" ry="2" />
+                  <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" />
+                </svg>
+              </button>
+            </div>
+
+            <div class="contact-card">
+              <div class="contact-card-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                </svg>
+              </div>
+              <div class="contact-card-body">
+                <span class="contact-label">Phone / WhatsApp</span>
+                <a href="tel:+923212088019" class="contact-value">+92 321 2088019</a>
+              </div>
+              <button
+                type="button"
+                class="copy-btn"
+                data-copy="+923212088019"
+                data-copy-label="Phone number"
+                aria-label="Copy phone number"
+                title="Copy phone number"
+              >
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="9" y="9" width="13" height="13" rx="2" ry="2" />
+                  <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" />
+                </svg>
+              </button>
+            </div>
+
+            <div class="contact-card">
+              <div class="contact-card-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                  <circle cx="12" cy="10" r="3" />
+                </svg>
+              </div>
+              <div class="contact-card-body">
+                <span class="contact-label">Location</span>
+                <span class="contact-value">Akhtar Colony, near DHA Phase-I, Karachi, Pakistan</span>
+              </div>
+            </div>
+
+            <div class="contact-social-row">
+              <a
+                href="https://github.com/iamsajidhanif"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-secondary"
+              >
+                <svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.02 1.75 2.68 1.25 3.33.95.1-.74.4-1.25.73-1.54-2.56-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.17 1.18a11.02 11.02 0 0 1 5.77 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.58.23 2.75.11 3.04.74.81 1.18 1.83 1.18 3.09 0 4.42-2.69 5.39-5.26 5.68.41.36.78 1.06.78 2.13 0 1.54-.01 2.78-.01 3.16 0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z" />
+                </svg>
+                GitHub
+              </a>
+              <a
+                href="https://www.linkedin.com/in/iamsajidhanif"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-secondary"
+              >
+                <svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M19 3A2 2 0 0 1 21 5v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z" />
+                </svg>
+                LinkedIn
+              </a>
+            </div>
+          </div>
+
+          <form class="contact-form reveal" id="contactForm" novalidate>
+            <div class="form-row">
+              <div class="form-field">
+                <label for="senderName">Your Name</label>
+                <input type="text" id="senderName" name="name" placeholder="e.g. Ayesha Khan" required autocomplete="name" />
+                <span class="field-error" id="nameError" aria-live="polite"></span>
+              </div>
+              <div class="form-field">
+                <label for="senderEmail">Email Address</label>
+                <input type="email" id="senderEmail" name="email" placeholder="you@company.com" required autocomplete="email" />
+                <span class="field-error" id="emailError" aria-live="polite"></span>
+              </div>
+            </div>
+
+            <div class="form-field">
+              <label for="messageSubject">Subject</label>
+              <input type="text" id="messageSubject" name="subject" placeholder="Full-time role / Project inquiry" required />
+              <span class="field-error" id="subjectError" aria-live="polite"></span>
+            </div>
+
+            <div class="form-field">
+              <label for="messageBody">Message</label>
+              <textarea id="messageBody" name="message" rows="5" placeholder="Tell me about the role, team, or project..." required></textarea>
+              <span class="field-error" id="messageError" aria-live="polite"></span>
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary btn-full">
+                <span>Compose Message</span>
+                <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="22" y1="2" x2="11" y2="13" />
+                  <polygon points="22 2 15 22 11 13 2 9 22 2" />
+                </svg>
+              </button>
+              <p class="form-note">
+                This static portfolio opens your email client with your validated message pre-filled
+                (no backend server required).
+              </p>
+            </div>
+
+            <div class="form-status" id="formStatus" role="status" aria-live="polite" hidden></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-mark brand-mark-sm" aria-hidden="true">MS</span>
+        <span>&copy; <span id="currentYear">2026</span> Muhammad Sajid &middot; Karachi, Pakistan</span>
+      </div>
+
+      <nav class="footer-links" aria-label="Footer navigation">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <a href="#hero" class="back-to-top" aria-label="Back to top">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <polyline points="18 15 12 9 6 15" />
+        </svg>
+      </a>
+    </div>
+  </footer>
+
+  <!-- Project Details Modal -->
+  <div class="modal-backdrop" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" id="modalClose" aria-label="Close project details">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18" />
+          <line x1="6" y1="6" x2="18" y2="18" />
+        </svg>
+      </button>
+      <div id="modalVisual" class="modal-visual"></div>
+      <div class="modal-content">
+        <div class="modal-meta">
+          <span class="date-badge" id="modalCategory"></span>
+          <span class="org-tag" id="modalYear"></span>
+          <span class="placeholder-tag">Dummy Placeholder</span>
+        </div>
+        <h3 id="modalTitle" class="modal-title"></h3>
+        <p id="modalDesc" class="modal-desc"></p>
+        <h4 class="modal-subtitle">Planned / Template Highlights</h4>
+        <ul id="modalHighlights" class="modal-highlights"></ul>
+        <div id="modalTags" class="tag-list"></div>
+        <div class="modal-actions">
+          <a id="modalLive" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Live Demo</a>
+          <a id="modalRepo" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Source Code</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
